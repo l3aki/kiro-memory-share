@@ -6,11 +6,36 @@
   "author": "l3aki",
   "license": "MIT",
   "minKiroCrewVersion": "0.17.0-rc.2",
-  "tags": ["system", "memory", "metrics"],
+  "iconPath": "assets/icon.png",
+  "screenshots": [
+    "assets/screenshots/card.png"
+  ],
+  "heroImage": "assets/hero.png",
+  "highlights": [
+    "Adds a Kiro total under MEM in the top-bar System metrics card",
+    "Splits it into sessions, MCP gateway, gateway, gateway helpers and the desktop app",
+    "Reads Kiro Crew's own memory breakdown, the same numbers as System > Sessions",
+    "One request when the card opens, cached for 5 seconds, no polling",
+    "Browser only: no backend, no sidebar page, no external network calls"
+  ],
+  "links": [
+    {
+      "label": "Source code",
+      "url": "https://github.com/l3aki/kiro-memory-share"
+    }
+  ],
+  "tags": [
+    "monitoring",
+    "memory",
+    "system",
+    "metrics"
+  ],
   "ui": {
     "startup": "dist/startup.mjs"
   },
   "permissions": {
-    "api": ["=/api/sessions/memory"]
+    "api": [
+      "=/api/sessions/memory"
+    ]
   }
 }
