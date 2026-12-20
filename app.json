@@ -1,0 +1,16 @@
+{
+  "name": "kiro-memory-share",
+  "version": "0.1.0",
+  "displayName": "Kiro Memory Share",
+  "description": "Shows Kiro Crew's total and per-part memory footprint inside the top-bar System metrics card.",
+  "author": "l3aki",
+  "license": "MIT",
+  "minKiroCrewVersion": "0.17.0-rc.2",
+  "tags": ["system", "memory", "metrics"],
+  "ui": {
+    "startup": "dist/startup.mjs"
+  },
+  "permissions": {
+    "api": ["=/api/sessions/memory"]
+  }
+}
