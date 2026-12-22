@@ -5,7 +5,7 @@
   "description": "Shows Kiro Crew's total and per-part memory footprint inside the top-bar System metrics card.",
   "author": "l3aki",
   "license": "MIT",
-  "minKiroCrewVersion": "0.17.0-rc.2",
+  "minKiroCrewVersion": "0.14.0",
   "iconPath": "assets/icon.png",
   "screenshots": [
     "assets/screenshots/card.png"

@@ -20,7 +20,7 @@ Shows how much memory Kiro Crew itself uses, inside the top-bar **System metrics
 
 - The app is a `ui.startup` module. It runs in every dashboard tab with the dashboard's own privileges, which is why Kiro Crew asks you to approve it from a terminal, for this app only, and again after each update.
 - It has no backend, no install or lifecycle scripts, no hooks and no MCP server. It adds no page.
-- Its only permission is `=/api/sessions/memory` (exact path). It calls no external host and stores nothing.
+- Its only permission is `=/api/sessions/memory` (exact path). That answer also lists each chat with its title, agent and process id. The app reads only the `totals` part and shows only the total and per-part figures. The whole answer stays in the page's memory for 5 seconds as the cache and is never stored or sent anywhere. See `src/startup.tsx` and `src/types.ts`. It calls no external host and stores nothing.
 - It finds the card in the page by its DOM structure. If a Kiro Crew release changes that card, the extra rows may stop showing until the app is updated.
 
 ## Build
